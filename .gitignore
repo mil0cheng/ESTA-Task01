@@ -1,0 +1,15 @@
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/DebugConfig/
+*.o
+*.d
+*.crf
+*.lnp
+*.dep
+*.htm
+*.map
+*.axf
+*.uvguix.*
+*.scvd
+Thumbs.db
+.DS_Store
